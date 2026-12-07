@@ -56,3 +56,5 @@ body.is-done #done { display: block; }
 .foot a:hover { text-decoration: underline; }
 @media (max-width: 736px) { .page .nf-form button { font-size: 1.2rem; padding: 0 0.75rem; } }
 .page > section > .t-h2 { margin-top: 3rem; }
+.page > section > .papers { margin-top: 1.5rem; }
+.papers .src { color: #8a8a8a; font-size: 0.85em; }
