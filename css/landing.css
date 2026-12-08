@@ -58,3 +58,10 @@ body.is-done #done { display: block; }
 .page > section > .t-h2 { margin-top: 3rem; }
 .page > section > .papers { margin-top: 1.5rem; }
 .papers .src { color: #8a8a8a; font-size: 0.85em; }
+.plist { list-style: none; padding: 0; margin: 2rem 0 0; color: #152942; }
+.plist li { display: flex; gap: 1rem; padding: 1.1rem 0; border-top: 1px solid #e6e6e6; }
+.plist .num { flex: 0 0 2rem; font-family: Aleo, serif; font-weight: 700; font-size: 1.4em; color: #4d8ff7; }
+.plist p { margin: 0.2em 0; line-height: 1.5; }
+.plist .ttl { font-weight: 700; }
+.plist .src { color: #8a8a8a; font-size: 0.85em; }
+.plist a { color: #4d8ff7; font-weight: 700; text-decoration: none; }
