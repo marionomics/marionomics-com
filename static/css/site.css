@@ -74,3 +74,8 @@ pre[class*="language-"] { background: var(--soft); border-radius: 10px; margin: 
   .top nav a { margin-left: 12px; font-size: 16px; }
   .archive li { flex-direction: column; gap: 0; }
 }
+
+/* Papers 2026 series posts */
+.serie { color: var(--grey); border-bottom: 1px solid var(--rule); padding-bottom: 14px; }
+.paper-card { background: var(--soft); border-radius: 10px; margin: 28px 0; padding: 6px 20px; }
+.paper-nav { line-height: 1.8; }
