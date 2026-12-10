@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 5 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p05">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de quién inventa las cosas que usas y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que la gente inventa para gente como ella, y que eso le sale caro a quien no está entre los que inventan.
 
-- Por qué algunas apps se sienten hechas para alguien más.
-- Cómo se mide para quién está pensado un producto.
-- Cuánto le cuesta eso a quien queda fuera.
+- Cuando el equipo fundador de una app pasa de ser solo hombres a ser solo mujeres, la proporción de usuarias sube 11.2 puntos porcentuales.
+- Como la mayoría de los fundadores son hombres, los productos nuevos que les sirven a las mujeres llegan menos, o llegan después.
+- Según el modelo de los autores, eso hace que el costo de vida relativo de las mujeres sea 18.7% mayor.
 
-Solemos pensar que lo que se inventa depende de lo que la gente pide. Este paper muestra que también depende de quién está inventando.
+Abajo te cuento cómo lo midieron, siguiendo a 10 mil usuarios en Estados Unidos y cruzando sus apps con quién las fundó.
 
 Vamos.
 

@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 26 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p26">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de un paper que traía en mi lista desde hace meses, y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que traía en mi lista desde hace meses. Encontró que, después de un diagnóstico de cáncer, la probabilidad de cometer un delito sube 14%.
 
-- Qué le pasa a la probabilidad de cometer un delito después de un diagnóstico de cáncer.
-- Por qué pasa: dinero y tiempo.
-- Qué puede hacer la política pública al respecto.
+- El efecto empieza unos dos años después del diagnóstico, crece hasta el quinto año y sigue alto al décimo.
+- Hay dos razones: el cáncer te quita ingresos, y si tu probabilidad de sobrevivir baja, el castigo esperado pesa menos.
+- Donde el apoyo social se redujo, el efecto fue más fuerte.
 
-Lo dejé para el final porque el título ya te lo cuenta todo.
+Abajo te cuento cómo lo midieron con 368 mil diagnósticos en Dinamarca, y por qué el año del diagnóstico el crimen incluso baja.
 
 Vamos.
 

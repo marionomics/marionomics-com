@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 14 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p14">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar del aceite de palma y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que los países que compran aceite de palma pueden frenar buena parte de la tala de la selva, si se ponen de acuerdo, y que sale barato.
 
-- Por qué es tan difícil frenar la deforestación en otro país.
-- Qué se puede hacer desde los países que compran.
-- Cuánto costaría.
+- Lo ideal sería un impuesto en el país productor, pero esa decisión le toca a un gobierno que vive de exportar.
+- Con aranceles coordinados y sostenidos entre los países compradores, las emisiones habrían bajado 5.4 gigatoneladas entre 1988 y 2016. El impuesto ideal habría logrado 7.4.
+- Esos aranceles costarían solo 15 dólares por tonelada de CO2 evitada.
 
-El aceite de palma está en tus galletas, tu champú y tu pan de caja. Y detrás de él hay selva talada.
+Abajo te cuento por qué un país solo no puede hacerlo, y por qué el arancel tiene que ser creíble para funcionar.
 
 Vamos.
 

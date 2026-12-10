@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 10 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p10">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de maestros y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando Dallas les pagó a sus mejores maestros por irse a las escuelas con peores resultados, las calificaciones subieron muchísimo, y que cuando quitó el bono se cayeron.
 
-- Por qué los buenos maestros casi nunca están donde más falta hacen.
-- Qué pasó cuando una ciudad les pagó por moverse.
-- Qué pasó cuando dejó de pagarles.
+- El bono era de 6 mil a 10 mil dólares al año, y en el primer año se reemplazó cerca de 80% de los maestros de esas escuelas.
+- Matemáticas subió más de 0.4 desviaciones estándar en el primer año, el doble de lo que en educación ya se considera un efecto grande.
+- En 2019 quitaron el bono en tres de las cuatro escuelas, los maestros se fueron y las ganancias se revirtieron.
 
-Todos tuvimos un maestro que nos cambió la vida y otro que solo pasaba lista. Este paper es sobre cómo repartirlos mejor.
+Más abajo va cómo lo midieron, y por qué, dólar por dólar, rinde más que reducir los grupos o pagar tutorías.
 
 Vamos.
 

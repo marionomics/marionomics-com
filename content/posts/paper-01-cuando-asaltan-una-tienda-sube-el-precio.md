@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 1 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p01">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de un robo y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando asaltan una tienda, también suben los precios de las tiendas de alrededor, y que la mayor parte del robo la termina pagando el cliente.
 
-- Por qué un asalto en una tienda termina en los precios de las demás.
-- Cómo se mide algo así sin que se te cuele la casualidad.
-- Cuánto del robo terminas pagando tú.
+- Después de un robo, la tienda asaltada sube sus precios 1.8%, y sus rivales a menos de 8 kilómetros los suben 1.7%.
+- Las vecinas suben porque el robo también les sube los costos a ellas: más vigilancia, más seguro, más cuidado con el efectivo.
+- Unos dos tercios del costo del robo terminan en el precio que paga el cliente.
 
-Cuando oímos de un asalto, pensamos en el dueño de la tienda y en el susto. Casi nunca pensamos en el cliente que llega la semana siguiente. Este paper le pone número a eso.
+Lo midieron con 511 tiendas del estado de Washington y cada robo que sufrieron entre 2018 y 2021. Abajo te cuento cómo separaron el efecto del robo de todo lo demás que mueve los precios.
 
 Vamos.
 

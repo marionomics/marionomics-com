@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 4 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p04">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de marineros, granjas y máquinas, y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando la guerra dejó sin trabajadores al campo inglés, los granjeros compraron máquinas, y que eso ayuda a explicar por qué la Revolución Industrial arrancó en Inglaterra.
 
-- Qué hace un negocio cuando de pronto no encuentra trabajadores.
-- Cómo se puede probar eso con datos de hace más de 200 años.
-- Qué tiene que ver con el origen de la Revolución Industrial.
+- Entre 1793 y 1815, la Marina Real pasó de 16 mil a 150 mil marineros, muchos sacados del campo.
+- Las regiones que perdieron más hombres adoptaron más máquinas, y solo de las que ahorran trabajo.
+- Los salarios del campo casi se duplicaron, y con la mano de obra así de cara, la máquina se pagaba sola.
 
-Si tienes un negocio y llevas meses buscando personal, este paper habla de ti, aunque pase en la Inglaterra de 1800.
+Lo probaron con 95 mil registros de marineros y 4,900 máquinas de hace más de 200 años; abajo te cuento cómo. Si llevas meses buscando personal para tu negocio, te va a sonar conocido.
 
 Vamos.
 

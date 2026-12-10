@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 25 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p25">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar del costo del cambio climático y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que el cambio climático cuesta unas diez veces más de lo que se pensaba, porque el daño viene de la temperatura del planeta más que de la de cada país.
 
-- Por qué las estimaciones anteriores se quedaban cortas.
-- Qué diferencia hay entre la temperatura de tu país y la del planeta.
-- Cuánto vale, en dinero, cada tonelada de CO2 que emitimos.
+- Un grado de calentamiento global reduce el PIB mundial más de 20% en el largo plazo.
+- Cada tonelada de CO2 le cuesta a la sociedad más de 1,200 dólares. La agencia ambiental de Estados Unidos usaba alrededor de 190.
+- Con daños así, a un país grande como Estados Unidos le convendría reducir sus emisiones aunque los demás no lo hagan.
 
-Es de los que cambian la conversación.
+Abajo te cuento por qué la temperatura global trae los huracanes, las sequías y las inundaciones que la temperatura local no captura.
 
 Vamos.
 

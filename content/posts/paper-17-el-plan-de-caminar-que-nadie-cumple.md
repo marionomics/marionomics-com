@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 17 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p17">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de un experimento para que la gente camine más y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que pagarle a la gente por caminar funciona 80% mejor si la dejas escoger su propio contrato, y al mismo costo.
 
-- Por qué el mismo incentivo para todos desperdicia dinero.
-- Cómo se puede personalizar sin saber nada de cada persona.
-- Cuánto mejora el resultado.
+- Un incentivo igual para todos se desperdicia: le paga al que ya caminaba y no mueve al que ve la meta demasiado lejos.
+- Al escoger entre varias opciones de contrato, cada persona revela qué meta le queda alcanzable.
+- Con ese diseño, el efecto de los incentivos sobre el ejercicio subió 80%, sin gastar más en pagos.
 
-Si alguna vez el doctor te dijo "tiene que caminar más" y no lo hiciste, este paper es sobre ti.
+Lo probaron con 6,800 adultos con diabetes e hipertensión en la India. Abajo te cuento cómo armaron el menú de contratos.
 
 Vamos.
 

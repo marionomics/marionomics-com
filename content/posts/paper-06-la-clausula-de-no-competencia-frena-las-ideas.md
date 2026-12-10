@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 6 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p06">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de las cláusulas de no competencia y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que las cláusulas de no competencia, las que te prohíben irte con la competencia, frenan las ideas nuevas, y que el costo no lo paga solo quien las firma.
 
-- Qué les pasa a las ideas cuando la gente no se puede cambiar de trabajo.
-- Cómo se mide algo tan difícil de ver como una idea que no nació.
-- Por qué los inventores atorados empiezan a citarse a sí mismos.
+- Cuando un estado de Estados Unidos las endurecía, sus inventores cambiaban de empresa 31% menos.
+- Cinco años después, las patentes habían caído 14%, sobre todo las más novedosas.
+- Las autocitas subieron 17%: los inventores atorados seguían trabajando sobre lo suyo y mezclaban menos sus ideas con las de otros.
 
-Casi todos firmamos contratos sin leer la letra chiquita. Este paper muestra lo que cuesta una de esas cláusulas, y no solo a quien la firma.
+Lo midieron con 26 cambios de ley entre 1991 y 2016. Abajo te cuento cómo se cuenta una idea que no llegó a nacer.
 
 Vamos.
 

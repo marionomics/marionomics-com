@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 11 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p11">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de una beca en Colombia y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando Colombia les pagó la universidad a los mejores alumnos de los hogares más pobres, nueve años después ganaban alrededor de 20% más.
 
-- Por qué el mejor del salón muchas veces no llega a la universidad.
-- Cómo se mide si una beca sirve, sin adivinar.
-- Cuánto ganaban sus beneficiarios nueve años después.
+- El programa, Ser Pilo Paga, prestaba la colegiatura completa en una universidad de alta calidad, y el préstamo se perdonaba si te graduabas.
+- Nueve años después, los beneficiarios ganaban alrededor de 20% más que alumnos casi idénticos que se quedaron afuera.
+- También tenían más probabilidad de llegar al 1% de mayores ingresos del país.
 
-Casi siempre discutimos las becas con pura intuición. Unos dicen que el talento se abre paso solo y otros que sin dinero no hay talento que valga. Cuando ves los números de este paper, esa discusión cambia.
+Abajo te cuento el truco para medirlo sin adivinar: comparar al que sacó justo el puntaje necesario con el que quedó un par de puntos abajo.
 
 Vamos.
 

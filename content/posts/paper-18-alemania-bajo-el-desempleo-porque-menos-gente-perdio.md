@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 18 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p18">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de una reforma laboral famosa y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando Alemania recortó su seguro de desempleo con las reformas Hartz, el desempleo bajó sobre todo porque menos gente perdió su trabajo.
 
-- Qué pasó con el desempleo en Alemania después de recortar el seguro de desempleo.
-- Por dónde bajó: más gente encontrando trabajo, o menos gente perdiéndolo.
-- Por qué esa diferencia importa.
+- 76% de la caída del desempleo vino de que menos gente perdiera o dejara su trabajo.
+- La explicación de siempre, que los desempleados buscaron con más ganas, explica solo una parte chica.
+- Una lectura: con un seguro menos generoso, quedarse sin trabajo sale más caro, y trabajadores y empresas cuidan más esa relación.
 
-Las reformas Hartz se citan muchísimo, a favor y en contra. Este paper revisa el mecanismo con cuidado.
+Abajo te cuento cómo midieron por separado a la gente que entra al desempleo y a la que sale de él.
 
 Vamos.
 

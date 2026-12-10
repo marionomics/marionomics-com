@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 3 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p03">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de las medicinas que se dejan de comprar y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando a adultos mayores de bajos ingresos les empezaron a cobrar sus medicinas, dejaron de comprar justo las que más les servían.
 
-- Qué pasa cuando a alguien con poco dinero le empiezan a cobrar sus medicinas.
-- Si la gente recorta lo que menos le sirve, como dice la teoría.
-- Cuál medicina terminó saliendo de la bolsa.
+- Recortaron 40% su gasto en medicinas y surtieron 16% menos recetas.
+- 60% del recorte vino de medicinas de alto beneficio clínico, y solo 15% de las de bajo beneficio.
+- La insulina, que les salía en unos 70 dólares por surtido, bajó 35%.
 
-Es una pregunta que se decide todos los días en el mostrador de una farmacia, casi siempre sin que nadie la mire.
+O sea, el copago bajó el gasto, pero no puso orden. Más abajo va cómo lo midieron con las mismas personas antes y después de que les cambiara el precio.
 
 Vamos.
 

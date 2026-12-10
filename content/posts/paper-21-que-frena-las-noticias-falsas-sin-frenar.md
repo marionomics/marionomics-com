@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 21 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p21">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de noticias falsas y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que, de cuatro maneras de frenar las noticias falsas en redes, la que mejor funcionó fue la más simple: recordarle a la gente, justo antes de compartir, que circula mucha información falsa.
 
-- Por qué es tan difícil frenar las noticias falsas en redes.
-- Qué se probó para lograrlo.
-- Cuál medida funcionó mejor, y por qué importa que no frene las verdaderas.
+- Lo probaron con un experimento aleatorio en Twitter durante las elecciones de Estados Unidos de 2022 y 2024.
+- El recordatorio redujo lo falso que se compartía más que la verificación de datos, el clic de confirmación o pedir que se pensara el contenido.
+- Y lo logró sin frenar la difusión de las noticias verdaderas.
 
-Todos tenemos un grupo de WhatsApp de la familia. Este paper es sobre lo que pasa justo antes de que alguien le dé "compartir".
+Abajo te cuento cómo eran las cuatro medidas, y por qué importa tanto medir lo verdadero al mismo tiempo que lo falso.
 
 Vamos.
 

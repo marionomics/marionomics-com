@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 13 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p13">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de un experimento con dinero gratis y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando a mil personas les dieron mil dólares al mes durante tres años, trabajaron un poco menos y usaron ese tiempo sobre todo para descansar.
 
-- Qué hace la gente cuando recibe un ingreso fijo sin condiciones.
-- Cómo se mide eso de forma limpia.
-- En qué se fue el tiempo que dejaron de trabajar.
+- Su participación en el mercado laboral bajó unos 4 puntos porcentuales, y su jornada, una o dos horas a la semana.
+- No consiguieron mejores trabajos: con sus datos, los autores descartan incluso mejoras pequeñas.
+- El bienestar subió el primer año y luego regresó al nivel del grupo de comparación.
 
-El ingreso básico universal es de esos temas donde cada quien ya tiene su respuesta antes de ver un dato. Este paper trae datos.
+Abajo te cuento cómo lo midieron con un sorteo, igual que un ensayo clínico, y en qué se fue el dinero.
 
 Vamos.
 

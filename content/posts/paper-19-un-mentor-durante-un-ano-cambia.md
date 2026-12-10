@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 19 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p19">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de mentores para niños y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que un año con un mentor voluntario, a los ocho o nueve años, les cambió el camino escolar a niños de familias con pocos recursos.
 
-- Por qué niños igual de buenos terminan en escuelas distintas según su familia.
-- Qué pasa cuando les asignan un mentor durante un año.
-- Cuánto cambia su camino.
+- A 212 niños de segundo y tercero de primaria en Alemania les asignaron por sorteo un mentor, normalmente un estudiante universitario, durante un año.
+- Los que tuvieron mentor tuvieron 20% más probabilidad de entrar a la vía alta de secundaria.
+- El programa no incluía dinero. Lo único que cambió fue tener cerca a alguien que les mostrara el camino.
 
-Muchos tuvimos a alguien, un tío, una vecina, un maestro, que nos dijo "tú puedes". Este paper mide lo que vale tener a esa persona.
+Abajo te cuento por qué en Alemania esa decisión se toma tan temprano, y por qué el sorteo permite atribuirle el efecto al mentor.
 
 Vamos.
 

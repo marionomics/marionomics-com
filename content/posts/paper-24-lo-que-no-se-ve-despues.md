@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 24 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p24">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de un tema difícil y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper duro, que encontró que los alumnos que vivieron un tiroteo en su escuela siguen pagando el costo años después, ya en el trabajo.
 
-- Qué les pasa a los alumnos que vivieron un tiroteo en su escuela, más allá del día del ataque.
-- Cómo se mide algo así.
-- Qué les pasa a las escuelas.
+- Después del tiroteo faltan más, repiten más años y tienen menos probabilidad de terminar la preparatoria y la universidad.
+- Entre los 24 y los 26 años tienen menos empleo y menores ingresos.
+- Las escuelas también cambian: pierden maestros y personal de apoyo, justo la gente que podría ayudar a los alumnos a recuperarse.
 
-Es un paper duro, pero importante, porque mide un costo que casi nunca se cuenta.
+Abajo te cuento cómo los siguieron con 26 años de datos de Texas, de la escuela hasta el primer trabajo.
 
 Vamos.
 

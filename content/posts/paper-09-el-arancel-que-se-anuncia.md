@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 9 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p09">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de aranceles y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que de los aranceles de 2025 se cobró menos de la mitad de lo anunciado, y que buena parte de la diferencia pasa por México.
 
-- Cuánto se cobró de verdad de los aranceles de 2025.
-- Qué papel jugó México en la diferencia.
-- Quién terminó pagando lo que sí se cobró.
+- En diciembre de 2025 la tasa anunciada iba en 25.7%. En la aduana se pagó 12.4%.
+- Las importaciones de Canadá y México que entraban por el T-MEC pasaron de menos de la mitad a casi 90%.
+- De lo que sí se cobró, 92% se trasladó a precios en Estados Unidos.
 
-En 2025 todos hablábamos de aranceles. Casi nadie fue a ver la aduana.
+Abajo te cuento de dónde sale la diferencia y por qué el papeleo del T-MEC de pronto se volvió dinero.
 
 Vamos.
 

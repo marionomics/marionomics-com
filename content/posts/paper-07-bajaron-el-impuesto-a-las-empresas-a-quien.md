@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 7 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p07">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de una discusión de sobremesa y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando Estados Unidos bajó el impuesto a las empresas de 35% a 21%, los salarios sí subieron, pero casi toda la ganancia se la llevaron los de arriba.
 
-- Qué pasó cuando Estados Unidos bajó el impuesto a las empresas.
-- Cómo se separa el efecto del impuesto de todo lo demás que pasaba en la economía.
-- A quién le tocó la ganancia.
+- Las empresas sí crecieron: su capital subió 4.6%, el empleo 1.3% y los dividendos 16.2%.
+- El salario mediano no se movió. Los cinco mejor pagados de cada empresa ganaron 2.6% más.
+- Sumando salarios y dividendos, 87% de las ganancias se fue al 10% de mayores ingresos.
 
-Si eres economista, ya tuviste esta discusión con algún tío. Ahora hay datos fiscales de verdad para tenerla.
+Abajo te cuento cómo lo separaron de todo lo demás que pasaba en la economía, con datos fiscales que conectan a cada empresa con sus trabajadores. Te va a servir para la próxima discusión con tu tío.
 
 Vamos.
 

@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 16 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p16">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar del TransMilenio y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que, si mides lo que vale el TransMilenio contando los minutos que ahorra, te quedas con la mitad de la cuenta.
 
-- Cómo se suele calcular lo que vale una obra de transporte.
-- Qué se le escapa a esa cuenta.
-- A quién le tocó la ganancia.
+- Los cálculos estándar capturan solo 52% de las ganancias de bienestar de la obra.
+- La otra mitad viene de que la ciudad se reacomodó: la gente encontró mejores combinaciones de dónde vivir y dónde trabajar, y las empresas encontraron mejores trabajadores.
+- La ganancia se repartió de forma bastante pareja entre grupos de ingreso.
 
-Si vives en una ciudad grande, tu día depende de cuánto tardas en llegar al trabajo. Este paper mide lo que vale cambiar eso, y encuentra que vale bastante más de lo que solemos contar.
+Abajo te cuento cómo lo midió, con un modelo de Bogotá construido con datos de dónde vive y dónde trabaja la gente.
 
 Vamos.
 

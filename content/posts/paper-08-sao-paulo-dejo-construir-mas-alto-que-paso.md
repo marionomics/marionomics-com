@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 8 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p08">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de edificios, rentas y vecinos, y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró que, cuando São Paulo dejó construir más alto, hubo más edificios y los precios bajaron un poco, y que el vecino que se opone está haciendo bien sus cuentas.
 
-- Qué pasa cuando una ciudad deja construir más alto.
-- Cómo se mide sin que se mezcle con todo lo demás que cambia en una ciudad.
-- Quién gana y quién pierde.
+- Donde se permitió construir más, los permisos para edificios de departamentos subieron alrededor de 66%.
+- En diez años serían unas 39 mil viviendas extra y una baja promedio de precios de 0.4%. Funciona, pero en pequeño.
+- Los dueños actuales pierden en papel unos 11,330 millones de reales, que pasan a quienes compran después.
 
-Si vives en una ciudad grande de América Latina, conoces este pleito. São Paulo lo convirtió en experimento.
+Abajo te cuento cómo lo midieron comparando cuadras parecidas de la misma ciudad, entre las 45 mil cuadras donde cambiaron las reglas en 2016.
 
 Vamos.
 

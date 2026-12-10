@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 12 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p12">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de los gérmenes que viajan dentro de una casa y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que el hermano menor se enferma más porque el mayor le trae los gérmenes de la escuela, y que eso se le nota décadas después.
 
-- Por qué el hermano menor se enferma más que el mayor.
-- Cómo se separa eso de todo lo demás que pasa en una familia.
-- Qué tanto dura el efecto.
+- Los hermanos menores tienen tasas de hospitalización por problemas respiratorios dos a tres veces más altas que sus hermanos mayores.
+- El mayor trae virus y bacterias a la casa, y el menor se expone a ellos a una edad en la que se defiende peor.
+- Esa exposición temprana se ve después en sus ingresos, en cuánto estudian, en su salud respiratoria y en su salud mental.
 
-Si tienes dos hijos, o fuiste el menor de varios, esta historia la conoces desde adentro.
+Abajo te cuento cómo lo separaron de todo lo demás que pasa en una familia, con los datos de cada niño de Dinamarca.
 
 Vamos.
 

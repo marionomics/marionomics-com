@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 15 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p15">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de las universidades más exclusivas de Estados Unidos y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que, con el mismo puntaje de admisión, los hijos del 1% más rico entran mucho más a las universidades más exclusivas de Estados Unidos, y que estudiar ahí sí te cambia la vida.
 
-- Por qué los hijos de las familias más ricas entran más a esas universidades.
-- Si estudiar ahí de verdad cambia tu vida, o solo entran los que de todos modos iban a triunfar.
-- Qué pasa con las universidades públicas.
+- Con el mismo puntaje, tienen más del doble de probabilidad de estudiar en una Ivy-Plus que alumnos de clase media. Dos tercios de la diferencia vienen de que los admiten más.
+- En las universidades públicas más importantes de cada estado, esa ventaja no existe.
+- Estudiar en una Ivy-Plus en lugar de una pública aumenta 50% la probabilidad de llegar al 1% de mayores ingresos.
 
-Es uno de los papers más comentados de los últimos años. Ya salió publicado, y vale la pena contarlo bien.
+Abajo te cuento cómo midieron eso último, comparando alumnos parecidos de la lista de espera: a unos los admitieron y a otros no.
 
 Vamos.
 

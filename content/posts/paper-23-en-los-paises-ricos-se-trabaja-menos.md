@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 23 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p23">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de cuánto trabaja el mundo y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que en los países ricos se trabaja apenas un poco menos que en los pobres, y que la diferencia está en los jóvenes y en los mayores.
 
-- Si los países ricos trabajan menos que los pobres.
-- Quién trabaja menos cuando un país se hace rico.
-- Qué tienen que ver los impuestos con eso.
+- Las horas trabajadas por adulto bajan muy poco cuando sube el ingreso por persona de un país.
+- En los países ricos trabajan menos los de 15 a 19 años, porque estudian, y los mayores de 60, porque tienen pensión. Entre los 20 y los 59, las horas casi no cambian.
+- Los impuestos al trabajo se relacionan con menos horas, pero sobre todo por lo que se hace con ellos y por las reglas sobre la jornada.
 
-En México se discute la semana de 40 horas, y en todos lados se compara cuánto trabaja cada país. Este paper trae los datos más completos que se han juntado.
+Abajo te cuento cómo lo midieron con las encuestas de empleo de 160 países, que cubren 97% de la población del mundo.
 
 Vamos.
 

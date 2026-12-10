@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 2 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p02">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de los gerentes que faltan y de tres cosas que deja claras:
+Hoy te quiero contar de un paper que encontró una razón por la que tantas empresas en países como el nuestro se quedan chicas: les faltan mandos medios, porque aquí un gerente sale carísimo.
 
-- Por qué tantas empresas en países como el nuestro se quedan chiquitas.
-- Qué tiene que ver un gerente con eso.
-- Cuánto pesa comparado con los sospechosos de siempre.
+- En los países pobres, un gerente cuesta mucho más, comparado con un trabajador de piso, que en los países ricos.
+- Ese costo extra pesa como un impuesto de alrededor de 23% sobre las empresas modernas.
+- Es más de lo que pesan la mala electricidad (5% o menos) y el crédito caro (cerca de 14%).
 
-Cuando una empresa no crece, buscamos al culpable en el banco, en la luz o en el gobierno. Este paper apunta a alguien que casi nadie mira.
+Abajo te cuento cómo lo midieron con más de 300 mil trabajadores en 146 países, y por qué el dueño que "no quiere delegar" a lo mejor está haciendo bien sus cuentas.
 
 Vamos.
 

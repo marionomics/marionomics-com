@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 20 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p20">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de bancos que quiebran y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que, en 160 años de bancos en Estados Unidos, casi ninguna quiebra fue solo por pánico: los bancos que quiebran ya venían mal.
 
-- Por qué quiebran los bancos, según 160 años de datos.
-- Si se puede ver venir.
-- Qué papel juega el pánico de la gente.
+- Antes de quebrar, los bancos acumulan pérdidas, su solvencia se deteriora y empiezan a financiarse con dinero más caro y menos estable.
+- Todo eso se ve en sus números públicos, así que las quiebras se pueden predecir.
+- Las corridas existen y aceleran la caída, pero casi siempre les pegan a bancos que ya eran débiles.
 
-En 2023 vimos caer a Silicon Valley Bank en dos días, con filas digitales de gente sacando su dinero. Este paper pone esa historia en perspectiva.
+Abajo te cuento cómo lo midieron con los balances de casi todos los bancos comerciales desde 1863, y el dato que delata a los que ya estaban quebrados antes de que se hiciera la fila.
 
 Vamos.
 

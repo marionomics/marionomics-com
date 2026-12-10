@@ -12,13 +12,13 @@ twitter: false
 ---
 <p class="serie"><i>Paper 22 de <a href="/papers/lista/">mis 26 papers de economía favoritos de 2026</a>. Si quieres que te llegue uno al día, <a href="/papers/?ref=web-p22">apúntate aquí</a>, es gratis.</i></p>
 
-Hoy te quiero contar de la Amazonía y de tres cosas que este paper deja claras:
+Hoy te quiero contar de un paper que encontró que proteger la Amazonía es mucho más barato de lo que imaginamos: un impuesto al carbono de 10 dólares por tonelada haría casi todo el trabajo.
 
-- Por qué se tala la selva, desde el punto de vista de quien la tala.
-- Cuánta selva tendría que haber, si contáramos bien su valor.
-- Qué tan caro sería protegerla.
+- A la Amazonía brasileña le falta selva del tamaño de dos Francias para llegar al nivel que conviene, si se cuenta el carbono que guarda.
+- Con 10 dólares por tonelada se preservaría 95% de ese carbono, con ganancias de bienestar de más de 1.6 billones de dólares.
+- Cobrarle a la ganadería ayuda, pero alcanza como mucho 87% de lo que lograría la mejor política.
 
-Solemos pensar en la Amazonía como algo que hay que salvar a cualquier precio. Este paper le pone precio, y el precio es más bajo de lo que imaginas.
+Abajo te cuento por qué basta tan poco: mucha de la tierra que se tala vale poco como pasto.
 
 Vamos.
 
