@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los 14 mil empleos de Gómez Palacio: los datos — Marionomics</title>
+<meta name="description" content="Explora los datos abiertos del IMSS detrás del salto de 13,750 empleos agrícolas en Gómez Palacio, Durango, en noviembre de 2026.">
+<style>
+@font-face { font-family: "CMU Serif"; src: url("/fonts/cmu/cmu-serif-500-roman.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "CMU Serif"; src: url("/fonts/cmu/cmu-serif-500-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "CMU Serif"; src: url("/fonts/cmu/cmu-serif-700-roman.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+:root { --ink:#1a1a1a; --grey:#555; --mid:#6b6b6b; --light:#bdbdbd; --rule:#e5e5e5; --soft:#f5f5f5; }
+* { box-sizing: border-box; }
+body { margin:0; background:#fff; color:var(--ink); font-family:"CMU Serif", Georgia, serif; font-size:18px; line-height:1.5; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+a { color: var(--ink); }
+.top { font-size: 15px; color: var(--grey); margin-bottom: 28px; }
+.top a { color: var(--grey); text-decoration: none; }
+h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; }
+h2 { font-size: 24px; margin: 56px 0 4px; }
+.lede { color: var(--grey); margin: 0 0 8px; }
+.unit { color: var(--grey); font-size: 15px; margin: 0 0 12px; }
+.note { color: var(--grey); font-size: 14px; margin-top: 8px; }
+figure { margin: 0; position: relative; }
+svg { display:block; width:100%; height:auto; overflow: visible; }
+svg text { font-family: "CMU Serif", Georgia, serif; fill: var(--ink); }
+.axis text { fill: var(--grey); font-size: 13px; }
+.axis line, .axis path { stroke: var(--rule); }
+.tabs { display:flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 16px; }
+.tabs button { font: inherit; font-size: 15px; padding: 6px 14px; border: 1px solid var(--light); background:#fff; color: var(--ink); border-radius: 999px; cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--ink); color:#fff; border-color: var(--ink); }
+.legend { display:flex; gap: 18px; flex-wrap: wrap; font-size: 15px; color: var(--grey); margin: 4px 0 10px; }
+.legend span::before { content:""; display:inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+.tip { position:absolute; pointer-events:none; background:#fff; border:1px solid var(--rule); border-radius:6px; padding:6px 10px; font-size:14px; line-height:1.35; box-shadow:0 2px 8px rgba(0,0,0,.08); opacity:0; transition: opacity .1s; white-space: nowrap; z-index: 2; }
+table { width:100%; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums; }
+th, td { padding: 7px 8px; border-bottom: 1px solid var(--rule); text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { font-weight: 700; font-size: 14px; color: var(--grey); }
+tr.hl td { font-weight: 700; }
+.big { font-size: 44px; font-weight: 700; line-height: 1; }
+.stats { display:flex; gap: 32px; flex-wrap: wrap; margin: 16px 0 8px; }
+.stats div { flex: 1 1 220px; }
+.stats p { margin: 4px 0 0; color: var(--grey); font-size: 15px; }
+footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--grey); }
+@media (max-width: 560px) { h1 { font-size: 28px; } .big { font-size: 36px; } }
+</style>
+</head>
+<body>
+<main>
+<div class="top"><a href="/">Marionomics</a></div>
+<h1>El misterioso caso de los 14 mil empleos: los datos</h1>
+<p class="lede">En noviembre de 2026 aparecieron 13,750 asegurados nuevos en el campo de Gómez Palacio, Durango, de un mes a otro. Aquí puedes ver con tus propios ojos los datos abiertos del IMSS que usé para revisarlos.</p>
+
+<h2>1. El salto</h2>
+<p class="unit">(Puestos de trabajo agrícolas afiliados al IMSS, al cierre de cada mes)</p>
+<div class="legend"><span style="--c:#1a1a1a">Gómez Palacio</span><span style="--c:#9e9e9e">Resto de Durango</span></div>
+<figure id="serie"></figure>
+<p class="note">Pasa el cursor (o el dedo) sobre la gráfica para ver cada mes.</p>
+
+<h2>2. No salieron de La Laguna de Coahuila</h2>
+<p class="unit">(Puestos agrícolas afiliados al IMSS por municipio, octubre y noviembre de 2026)</p>
+<table id="laguna"><thead><tr><th>Municipio</th><th>Octubre</th><th>Noviembre</th><th>Cambio</th></tr></thead><tbody></tbody></table>
+<p class="note">Si una empresa se hubiera mudado de Torreón o de la Laguna de Coahuila, veríamos una caída parecida en esos municipios. No la hay. Tampoco hubo una caída de ese tamaño en el campo de ningún otro estado.</p>
+
+<h2>3. ¿Quiénes son?</h2>
+<p class="unit">(Distribución de los asegurados del campo, noviembre de 2026, porcentaje)</p>
+<div class="tabs" role="group" aria-label="Variable">
+  <button data-k="sexo" aria-pressed="true">Sexo</button>
+  <button data-k="edad" aria-pressed="false">Edad</button>
+  <button data-k="salario_rango" aria-pressed="false">Salario (veces el mínimo)</button>
+</div>
+<div class="legend"><span style="--c:#1a1a1a">Las 13,750 altas nuevas</span><span style="--c:#9e9e9e">Resto del campo en Durango</span><span style="--c:#d6d6d6">Campo en todo el país</span></div>
+<figure id="dist"></figure>
+<p class="note" id="dist-note"></p>
+
+<h2>4. El salario de $480</h2>
+<div class="stats">
+  <div><div class="big" id="s480n"></div><p>de las altas nuevas cotiza con un salario promedio de exactamente $480.00 diarios</p></div>
+  <div><div class="big" id="s480d"></div><p>del resto del campo en Durango tiene ese salario exacto</p></div>
+</div>
+<p class="unit">(Porcentaje de asegurados según su salario diario de cotización, en tramos de $10)</p>
+<div class="tabs" role="group" aria-label="Grupo">
+  <button data-g="nuevas" aria-pressed="true">Las altas nuevas</button>
+  <button data-g="durango" aria-pressed="false">Resto del campo en Durango</button>
+</div>
+<figure id="hist"></figure>
+<p class="note">Los datos abiertos del IMSS no vienen por persona: vienen en grupos por patrón, sexo, edad y rango de salario, con el salario promedio de cada grupo. Que casi todos los grupos de las altas nuevas promedien exactamente $480.00 indica que prácticamente todas las personas tienen ese salario.</p>
+<p class="note">En el resto del campo, los salarios sí se juntan cerca de $330, pero eso es normal: es el salario mínimo de 2026 ($315.04) con las prestaciones de ley, el piso legal. Aun así, ningún monto exacto concentra más de 6.4% de los asegurados. $480 no corresponde a ningún piso legal.</p>
+
+<footer>
+<p>Fuente: IMSS, datos abiertos de asegurados (asg), octubre y noviembre de 2026 y serie mensual 2019–2026; CONAPO, proyecciones de población municipal. Cálculos propios. Campo = división 0 del IMSS (agricultura, ganadería, silvicultura, pesca y caza). Las altas nuevas son los asegurados de la rama agricultura (0101) en Gómez Palacio de patrones con más de 1,000 trabajadores, que en octubre no existían.</p>
+<p>Datos de esta página: <a href="data.json">data.json</a>. Mario A. García, <a href="/">marionomics.com</a>.</p>
+</footer>
+</main>
+<script>
+const C = { nuevas:'#1a1a1a', durango:'#9e9e9e', pais:'#d6d6d6' };
+const NOMBRE = { nuevas:'Altas nuevas', durango:'Resto de Durango', pais:'Todo el país' };
+const fmt = n => n.toLocaleString('es-MX');
+const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const mes = f => MESES[+f.slice(5)-1] + ' ' + f.slice(0,4);
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function tip(fig) { let t = fig.querySelector('.tip'); if (!t) { t = document.createElement('div'); t.className = 'tip'; fig.appendChild(t); } return t; }
+function showTip(fig, html, x, y) { const t = tip(fig); t.innerHTML = html; t.style.opacity = 1; const w = fig.clientWidth; const tw = t.offsetWidth; t.style.left = Math.min(Math.max(x - tw/2, 0), w - tw) + 'px'; t.style.top = (y - t.offsetHeight - 10) + 'px'; }
+function hideTip(fig) { tip(fig).style.opacity = 0; }
+
+fetch('data.json').then(r => r.json()).then(D => {
+  serie(D); laguna(D); dist(D, 'sexo'); hist(D, 'nuevas');
+  document.getElementById('s480n').textContent = D.exacto480.nuevas.toLocaleString('es-MX') + '%';
+  document.getElementById('s480d').textContent = D.exacto480.durango.toLocaleString('es-MX') + '%';
+  document.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { document.querySelectorAll('[data-k]').forEach(x => x.setAttribute('aria-pressed', x === b)); dist(D, b.dataset.k); });
+  document.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { document.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); hist(D, b.dataset.g); });
+  addEventListener('resize', () => { serie(D); const k = document.querySelector('[data-k][aria-pressed="true"]').dataset.k; dist(D, k); hist(D, document.querySelector('[data-g][aria-pressed="true"]').dataset.g); });
+});
+
+function serie(D) {
+  const fig = document.getElementById('serie'); fig.innerHTML = '';
+  const W = fig.clientWidth, H = 300, m = {l: 52, r: 110, t: 10, b: 28};
+  const s = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Puestos agrícolas en Gómez Palacio y en el resto de Durango, 2019 a 2026'}, fig);
+  const d = D.serie, n = d.length, ymax = 24000;
+  const x = i => m.l + i * (W - m.l - m.r) / (n - 1), y = v => H - m.b - v * (H - m.t - m.b) / ymax;
+  const ax = el('g', {class: 'axis'}, s);
+  for (let v = 0; v <= ymax; v += 6000) { el('line', {x1: m.l, x2: W - m.r, y1: y(v), y2: y(v)}, ax); el('text', {x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end'}, ax).textContent = fmt(v); }
+  d.forEach((p, i) => { if (p.f.endsWith('-01')) el('text', {x: x(i), y: H - 8, 'text-anchor': 'middle'}, ax).textContent = p.f.slice(0, 4); });
+  [['resto', C.durango, 'Resto de Durango'], ['gomez', C.nuevas, 'Gómez Palacio']].forEach(([k, c, lab]) => {
+    el('path', {d: d.map((p, i) => (i ? 'L' : 'M') + x(i) + ',' + y(p[k])).join(''), fill: 'none', stroke: c, 'stroke-width': 2, 'stroke-linejoin': 'round'}, s);
+    const last = d[n - 1][k]; el('text', {x: x(n - 1) + 8, y: y(last) + 4, 'font-size': 14}, s).textContent = lab;
+  });
+  el('circle', {cx: x(n - 1), cy: y(d[n - 1].gomez), r: 4, fill: C.nuevas, stroke: '#fff', 'stroke-width': 2}, s);
+  const cross = el('line', {y1: m.t, y2: H - m.b, stroke: '#9e9e9e', 'stroke-width': 1, opacity: 0}, s);
+  const hit = el('rect', {x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent'}, s);
+  const move = ev => { const r = s.getBoundingClientRect(); const px = (ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left; const i = Math.max(0, Math.min(n - 1, Math.round((px * W / r.width - m.l) / ((W - m.l - m.r) / (n - 1))))); const p = d[i]; cross.setAttribute('x1', x(i)); cross.setAttribute('x2', x(i)); cross.setAttribute('opacity', 1); showTip(fig, `<b>${mes(p.f)}</b><br>Gómez Palacio: ${fmt(p.gomez)}<br>Resto de Durango: ${fmt(p.resto)}`, x(i) * r.width / W, y(p.gomez) * r.height / H); };
+  hit.addEventListener('mousemove', move); hit.addEventListener('touchmove', move, {passive: true});
+  hit.addEventListener('mouseleave', () => { cross.setAttribute('opacity', 0); hideTip(fig); });
+}
+
+function laguna(D) {
+  const tb = document.querySelector('#laguna tbody');
+  tb.innerHTML = D.laguna.map(r => { const c = r.nov - r.oct; return `<tr class="${r.mun.startsWith('Gómez') ? 'hl' : ''}"><td>${r.mun}</td><td>${fmt(r.oct)}</td><td>${fmt(r.nov)}</td><td>${c > 0 ? '+' : c < 0 ? '−' : ''}${fmt(Math.abs(c))}</td></tr>`; }).join('');
+}
+
+const NOTAS = {
+  sexo: 'La mitad de las altas nuevas son mujeres, igual que la población adulta de Gómez Palacio (50.5%). En el resto del campo de Durango, 8 de cada 10 asegurados son hombres.',
+  edad: 'La edad no tiene nada raro: se parece a la del campo en el estado y en el país, con un poco más de personas de 60 años o más.',
+  salario_rango: 'Todas las altas nuevas caen en el mismo rango, de 1 a 2 salarios mínimos. En el resto del campo hay más variedad.'
+};
+function dist(D, k) {
+  const fig = document.getElementById('dist'); fig.innerHTML = '';
+  document.getElementById('dist-note').textContent = NOTAS[k];
+  const cats = D[k].cats, g = ['nuevas', 'durango', 'pais'];
+  const W = fig.clientWidth, bh = 9, gap = 2, grp = 3 * bh + 2 * gap + 12, m = {l: 92, r: 52, t: 4, b: 4};
+  const H = m.t + m.b + cats.length * grp;
+  const vmax = Math.max(...g.flatMap(x => D[k][x]));
+  const s = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Distribución por ' + k}, fig);
+  const sx = v => v * (W - m.l - m.r) / vmax;
+  cats.forEach((c, i) => {
+    const y0 = m.t + i * grp;
+    el('text', {x: m.l - 10, y: y0 + 1.5 * bh + gap + 4, 'text-anchor': 'end', 'font-size': 14}, s).textContent = c;
+    g.forEach((gr, j) => {
+      const v = D[k][gr][i], y = y0 + j * (bh + gap), w = Math.max(sx(v), v > 0 ? 2 : 0);
+      const r = el('rect', {x: m.l, y, width: w, height: bh, rx: 2, fill: C[gr]}, s);
+      if (gr === 'nuevas') el('text', {x: m.l + w + 6, y: y + bh - 1, 'font-size': 12}, s).textContent = v.toLocaleString('es-MX') + '%';
+      const hit = el('rect', {x: m.l, y: y - 1, width: W - m.l - m.r, height: bh + 2, fill: 'transparent'}, s);
+      hit.addEventListener('mousemove', ev => { const b = s.getBoundingClientRect(); showTip(fig, `<b>${c}</b><br>${NOMBRE[gr]}: ${v.toLocaleString('es-MX')}%`, ev.clientX - b.left, (y) * b.height / H); r.setAttribute('stroke', '#1a1a1a'); });
+      hit.addEventListener('mouseleave', () => { hideTip(fig); r.removeAttribute('stroke'); });
+    });
+  });
+  el('line', {x1: m.l, x2: m.l, y1: 0, y2: H, stroke: '#9e9e9e'}, s);
+}
+
+function hist(D, gr) {
+  const fig = document.getElementById('hist'); fig.innerHTML = '';
+  const b = D.hist.bins, v = D.hist[gr], n = b.length;
+  const W = fig.clientWidth, H = 240, m = {l: 40, r: 10, t: 16, b: 28};
+  const s = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Asegurados por salario diario'}, fig);
+  const ymax = 100, bw = (W - m.l - m.r) / n;
+  const y = p => H - m.b - p * (H - m.t - m.b) / ymax;
+  const ax = el('g', {class: 'axis'}, s);
+  for (let p = 0; p <= 100; p += 25) { el('line', {x1: m.l, x2: W - m.r, y1: y(p), y2: y(p)}, ax); el('text', {x: m.l - 6, y: y(p) + 4, 'text-anchor': 'end'}, ax).textContent = p; }
+  b.forEach((lo, i) => { if (lo % 100 === 0) el('text', {x: m.l + i * bw, y: H - 8, 'text-anchor': 'middle'}, ax).textContent = '$' + lo; });
+  b.forEach((lo, i) => {
+    const p = v[i]; const h = H - m.b - y(p);
+    const r = el('rect', {x: m.l + i * bw + 1, y: y(p), width: Math.max(bw - 2, 1), height: h, rx: Math.min(2, h/2), fill: gr === 'nuevas' ? C.nuevas : C.durango}, s);
+    const hit = el('rect', {x: m.l + i * bw, y: m.t, width: bw, height: H - m.t - m.b, fill: 'transparent'}, s);
+    hit.addEventListener('mousemove', ev => { const bb = s.getBoundingClientRect(); showTip(fig, `<b>$${lo} a $${lo + 9.99}</b><br>${p.toLocaleString('es-MX', {maximumFractionDigits: 1})}% de los asegurados`, ev.clientX - bb.left, Math.min(y(p), H - m.b - 20) * bb.height / H); });
+    hit.addEventListener('mouseleave', () => hideTip(fig));
+  });
+  const i480 = b.indexOf(480);
+  if (gr === 'nuevas') el('text', {x: m.l + (i480 + 1) * bw + 6, y: y(v[i480]) + 14, 'font-size': 14}, s).textContent = '$480: ' + v[i480].toLocaleString('es-MX', {maximumFractionDigits: 1}) + '%';
+  else {
+    const i330 = b.indexOf(330);
+    el('text', {x: m.l + (i330 + 1) * bw + 6, y: y(v[i330]) + 14, 'font-size': 14}, s).textContent = 'Salario mínimo con prestaciones ($330.57)';
+    el('text', {x: m.l + (i480 + 1) * bw + 6, y: y(30), 'font-size': 14, fill: '#555'}, s).textContent = 'Nadie en $480 exactos';
+  }
+}
+</script>
+</body>
+</html>
