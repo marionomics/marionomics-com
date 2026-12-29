@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- 1. Título y descripción que salen en Google y al compartir -->
+  <title>TÍTULO DE LA PÁGINA</title>
+  <meta name="description" content="Una frase que diga qué se lleva quien deja su correo.">
+  <meta property="og:title" content="TÍTULO DE LA PÁGINA">
+  <meta property="og:description" content="Una frase que diga qué se lleva quien deja su correo.">
+  <meta property="og:image" content="portada.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Tema claro: Inter. Si usas el tema oscuro, agrega &family=Montserrat:wght@400;600;700&family=Source+Sans+3:wght@700 -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;1,600&display=swap">
+  <link rel="stylesheet" href="/landing/plantilla.css">
+  <script src="/js/formulario.js" defer></script>
+</head>
+<!-- 2. Para el estilo de guia.marionomics.com usa <body class="tema-oscuro"> -->
+<body>
+
+<main id="inicio">
+  <section class="tarjeta">
+    <h1 class="titulo">La promesa en una frase</h1>
+    <img class="portada" src="portada.jpg" alt="Portada del libro">
+
+    <!-- 3. Cambia data-lista por el ID de la lista de Notifuse -->
+    <form class="nf-form" data-lista="ID_DE_LA_LISTA" action="javascript:void(0)" novalidate>
+      <input name="email" type="email" placeholder="Tu correo que más lees aquí" autocomplete="email" required>
+      <input name="website" class="nf-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Comenzar el curso</button>
+      <p class="nf-msg"></p>
+    </form>
+
+    <p class="texto">Quién eres y por qué te deben creer, en dos o tres líneas.</p>
+    <p class="texto">Una frase que conecte contigo.</p>
+
+    <ul class="palomitas">
+      <li>Beneficio concreto 1</li>
+      <li>Beneficio concreto 2</li>
+      <li>Beneficio concreto 3</li>
+    </ul>
+
+    <p class="texto">Qué es el curso y qué consigue quien lo toma.</p>
+
+    <p class="testimonio">"Un testimonio corto"<span class="prueba">Prueba social (descargas, alumnos)</span></p>
+  </section>
+
+  <section class="tarjeta" style="background:transparent">
+    <form class="nf-form" data-lista="ID_DE_LA_LISTA" action="javascript:void(0)" novalidate>
+      <input name="email" type="email" placeholder="Tu correo que más lees aquí" autocomplete="email" required>
+      <input name="website" class="nf-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Comenzar el curso</button>
+      <p class="nf-msg"></p>
+    </form>
+  </section>
+</main>
+
+<!-- 4. Lo que ve la persona después de dejar su correo -->
+<section id="listo" class="tarjeta">
+  <h2 class="subtitulo">¡Listo! Revisa tu correo</h2>
+  <p class="texto centrado">La primera lección ya va en camino. Si no la ves en unos minutos, busca en promociones o spam.</p>
+</section>
+
+<p class="pie">© Mario A. García Meza · <a href="https://marionomics.com">marionomics.com</a></p>
+</body>
+</html>
