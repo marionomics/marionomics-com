@@ -202,7 +202,11 @@ footer { margin-top: 72px; padding-top: 16px; border-top: 1px solid var(--rule);
 <h2>Dónde puede crecer Durango</h2>
 <div class="big">12</div>
 <p class="big-text">Subsectores son motores de crecimiento.</p>
-<p>En ellos Durango está más especializado que el país y su empleo creció más que en el país de 2018 a 2023. Son la base sobre la cual conviene construir. Los cinco con más empleo:</p>
+<p>En ellos Durango está más especializado que el país y su empleo creció más que en el país de 2018 a 2023. Son la base sobre la cual conviene construir.</p>
+<p class="unit">Cada círculo es un subsector con al menos 1,000 personas ocupadas en Durango. Su tamaño indica el empleo. Hacia la derecha, Durango está más especializado que el país. Hacia arriba, su empleo creció más que en el país.</p>
+<figure id="g-matriz"></figure>
+<p class="src">En negro, los 12 motores. Los números corresponden a la lista de abajo. Las escalas comprimen los valores extremos para que el resto no quede amontonado en el centro. Fuente: INEGI, Censos Económicos 2019 y 2024 (2018–2023).</p>
+<p>Los cinco motores con más empleo:</p>
 <ol class="prop">
   <li>Fabricación de equipo de transporte (autopartes): 40,754 personas ocupadas.</li>
   <li>Industria alimentaria: 19,325.</li>
@@ -211,7 +215,6 @@ footer { margin-top: 72px; padding-top: 16px; border-top: 1px solid var(--rule);
   <li>Comercio al por mayor de abarrotes y alimentos: 10,692.</li>
 </ol>
 <p>Otros 21 subsectores son emergentes: Durango todavía no está especializado en ellos, pero su empleo crece más rápido que en el país. Son las apuestas posibles.</p>
-<p class="src">Fuente: INEGI, Censos Económicos 2019 y 2024. Subsectores con al menos 1,000 personas ocupadas en Durango.</p>
 </section>
 
 <!-- 6 -->
@@ -301,10 +304,47 @@ function franja(id, valores, resaltado, pais) {
   el('text', { x: W - m.r, y: H + 14, 'text-anchor': 'end', 'font-size': 13, fill: '#555' }, s, 'Mayor ' + fmt(hi, 1) + '%');
 }
 
+/* Matriz de oportunidades: especialización (eje x, logarítmico) contra crecimiento relativo del empleo (eje y,
+   simétrico logarítmico). Los motores en negro; los cinco con más empleo llevan su número de la lista. */
+function matriz(id, puntos) {
+  const fig = document.getElementById(id); fig.innerHTML = '';
+  const W = fig.clientWidth, H = Math.round(Math.min(Math.max(W * 0.85, 300), 420));
+  const m = { t: 24, r: 10, b: 26, l: 10 };
+  const lx = Math.max(...puntos.map(p => Math.abs(Math.log10(p.cl)))) * 1.05;
+  const sl = v => Math.sign(v) * Math.log1p(Math.abs(v) / 10);
+  const ly = Math.max(...puntos.map(p => Math.abs(sl(p.v)))) * 1.08;
+  const x = cl => m.l + (Math.log10(cl) + lx) / (2 * lx) * (W - m.l - m.r);
+  const y = v => m.t + (ly - sl(v)) / (2 * ly) * (H - m.t - m.b);
+  const emax = Math.max(...puntos.map(p => p.empleo));
+  const r = e => 2.5 + Math.sqrt(e / emax) * 12;
+  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Matriz de oportunidades de Durango: 12 subsectores son motores de crecimiento' }, fig);
+  el('line', { x1: x(1), x2: x(1), y1: m.t, y2: H - m.b, stroke: '#9e9e9e' }, s);
+  el('line', { x1: m.l, x2: W - m.r, y1: y(0), y2: y(0), stroke: '#9e9e9e' }, s);
+  const esq = (t, xx, yy, a, fuerte) => el('text', { x: xx, y: yy, 'text-anchor': a, 'font-size': 13, 'letter-spacing': '.06em', fill: fuerte ? '#1a1a1a' : '#555', 'font-weight': fuerte ? 700 : 400 }, s, t);
+  esq('MOTOR', W - m.r, m.t - 8, 'end', true); esq('EMERGENTE', m.l, m.t - 8, 'start');
+  esq('EN RIESGO', W - m.r, H - 6, 'end'); esq('REZAGADO', m.l, H - 6, 'start');
+  [...puntos].sort((a, b) => b.empleo - a.empleo).forEach(p => {
+    const motor = p.cuadrante === 'motor';
+    const c = el('circle', { cx: x(p.cl), cy: y(p.v), r: r(p.empleo), fill: motor ? '#1a1a1a' : '#d6d6d6', 'fill-opacity': motor ? 0.9 : 0.8, stroke: '#fff', 'stroke-width': 0.8 }, s);
+    el('title', {}, c, p.nombre);
+  });
+  // Números sin encimarse: se prueba arriba a la derecha, abajo a la derecha, arriba a la izquierda y abajo a la izquierda.
+  const puestas = [], choca = (a, b) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
+  puntos.filter(p => p.cuadrante === 'motor').sort((a, b) => b.empleo - a.empleo).slice(0, 5).forEach((p, k) => {
+    const cx = x(p.cl), cy = y(p.v), d = r(p.empleo) * 0.72 + 5;
+    const caja = (tx, ty) => ({ tx, ty, c: { x0: tx - 6, x1: tx + 6, y0: ty - 13, y1: ty + 2 } });
+    const ops = [caja(cx + d, cy - d + 8), caja(cx + d, cy + d + 6), caja(cx - d, cy - d + 8), caja(cx - d, cy + d + 6)];
+    const o = ops.find(o => !puestas.some(q => choca(o.c, q))) || ops[0];
+    puestas.push(o.c);
+    el('text', { x: o.tx, y: o.ty, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, stroke: '#fff', 'stroke-width': 3.5, 'paint-order': 'stroke' }, s, String(k + 1));
+  });
+}
+
 let D = null;
 function dibujar() {
   if (!D) return;
   barras('g-aportaciones', D.aportaciones.grupos, { unidad: '', etiqueta: 'Aportación de cada actividad al cambio del PIB de Durango en 2025, en puntos porcentuales' });
+  matriz('g-matriz', D.matriz.puntos);
   franja('g-ciudades', D.ciudades.valores, 'Durango, Dgo.', D.ciudades.pais);
   barras('g-componentes', D.componentes.valores, { ref: { nombre: 'Inflación general del país, ' + fmt(D.componentes.general, 2) + '%', v: D.componentes.general }, etiqueta: 'Cambio anual de precios por grupo en el país, noviembre de 2026' });
   barras('g-municipios', D.salarios_municipio.valores, { ref: { nombre: 'Promedio del estado, ' + sgn(D.salarios_municipio.estado, 1) + '%', v: D.salarios_municipio.estado }, marcar: f => f.vigilar, etiqueta: 'Cambio real del salario promedio de los trabajadores formales por municipio, noviembre de 2026' });
