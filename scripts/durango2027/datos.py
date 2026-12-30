@@ -16,12 +16,14 @@ from pathlib import Path
 DESTINO = Path(__file__).resolve().parents[2] / "static" / "2027" / "data.json"
 
 
+
 def leer(base: Path, nombre: str) -> dict:
     return json.loads((base / nombre).read_text(encoding="utf-8"))
 
 
 def main(base: Path) -> None:
     des = leer(base, "estado/desempeno.json")
+    op = leer(base, "estado/oportunidades.json")
     pre = leer(base, "estado/precios.json")
     datos = {
         "fuente": "Durango en Números 2027 (web/static/datos), edición congelada",
@@ -44,6 +46,15 @@ def main(base: Path) -> None:
             "periodo": pre["mensual"]["periodo"],
             "general": pre["mensual"]["pais"],
             "valores": [{"nombre": c["nombre"], "v": c["v"]} for c in pre["componentes"]],
+        },
+        "matriz": {
+            "corte": op["corte"],
+            "conteo": op["conteo"],
+            "puntos": [
+                {"codigo": p["codigo"], "nombre": p["actividad"], "cl": p["cl"],
+                 "v": p["ventaja_pp"], "empleo": p["empleo"], "cuadrante": p["cuadrante"]}
+                for p in op["puntos"]
+            ],
         },
         "salarios_municipio": {
             "mes": pre["salarios"]["mes"],
