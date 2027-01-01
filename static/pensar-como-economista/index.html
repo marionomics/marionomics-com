@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pensar como economista: curso gratis por correo</title>
+  <meta name="description" content="5 cosas que la carrera no alcanza a enseñarte, en un correo al día durante 5 días. Curso gratis de Mario A. García Meza.">
+  <meta property="og:title" content="Pensar como economista: 5 cosas que la carrera no alcanza a enseñarte">
+  <meta property="og:description" content="Curso gratis por correo: un correo al día durante 5 días.">
+  <meta property="og:image" content="https://marionomics.com/landing/autor.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;1,600&display=swap">
+  <link rel="stylesheet" href="/landing/plantilla.css">
+  <style>
+    .foto { display: block; width: 9rem; height: 9rem; margin-left: auto; margin-right: auto; object-fit: cover; object-position: 50% 20%; border-radius: 50%; }
+    .dias { list-style: none; padding: 0; counter-reset: dia; }
+    .dias li { position: relative; padding-left: 4.2rem; font-size: 1.05rem; line-height: 1.55; }
+    .dias li + li { margin-top: 0.9rem; }
+    .dias li::before { counter-increment: dia; content: "Día " counter(dia); position: absolute; left: 0; top: 0.05rem; font-weight: 700; color: var(--acento); }
+    .dias strong { display: block; }
+    .bajada { text-align: center; font-size: 1.15rem; color: var(--texto-suave); }
+  </style>
+  <script src="/js/formulario.js" defer></script>
+</head>
+<body>
+
+<main id="inicio">
+  <section class="tarjeta">
+    <h1 class="titulo">Pensar como economista: 5 cosas que la carrera no alcanza a enseñarte</h1>
+    <p class="bajada">Un curso gratis por correo. Te llega un correo al día durante 5 días.</p>
+
+    <form class="nf-form" data-lista="ID_DE_LA_LISTA" action="javascript:void(0)" novalidate>
+      <input name="email" type="email" placeholder="Tu correo que más lees aquí" autocomplete="email" required>
+      <input name="website" class="nf-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Quiero el curso</button>
+      <p class="nf-msg"></p>
+    </form>
+
+    <p class="texto">La carrera te da las herramientas, pero hay cosas que casi nadie te enseña en el salón: cómo conectar temas que parecen de otras áreas, cómo evaluar una política sin casarte con un bando y qué hacer ahora que la inteligencia artificial hace buena parte del trabajo con datos.</p>
+    <p class="texto">De eso trata este curso. La idea no es que sepas más datos curiosos, sino que entiendas mejor cómo funciona el mundo para que tomes mejores decisiones y veas oportunidades que antes se te pasaban.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2 class="subtitulo">Lo que recibes cada día</h2>
+    <ol class="dias">
+      <li><strong>Lo que Keynes pedía de un buen economista</strong>Por qué un economista tiene que ser un poco de muchas cosas, y cómo conectar áreas sin estudiar cinco carreras.</li>
+      <li><strong>Deja el pleito entre capitalismo y socialismo</strong>Cómo evaluar un programa por lo que logra, caso por caso, en lugar de discutir por etiquetas.</li>
+      <li><strong>Qué cambia para el economista con la inteligencia artificial</strong>Lo que la IA ya hace por ti y el trabajo que sigue siendo tuyo.</li>
+      <li><strong>Para qué leer libros si la IA te da la respuesta</strong>La respuesta nunca fue lo importante. Lo que vale es el proceso de entender.</li>
+      <li><strong>Cómo leer un libro difícil de economía sin abandonarlo</strong>Leer por partes, con alguien que ya lo leyó, y pasar del capítulo 3.</li>
+    </ol>
+    <p class="texto">Al terminar te cuento del Book Club de Economía, donde leemos juntos un libro al mes, por si quieres seguir leyendo acompañado. Puedes darte de baja cuando quieras desde cualquier correo.</p>
+  </section>
+
+  <section class="tarjeta">
+    <img class="foto" src="/landing/autor.jpg" alt="Mario A. García Meza">
+    <p class="texto centrado">Soy Mario García Meza, profesor-investigador en la UJED, en Durango, y escribo Marionomics. Este curso reúne lo que me hubiera gustado que alguien me platicara cuando empezaba.</p>
+
+    <form class="nf-form" data-lista="ID_DE_LA_LISTA" action="javascript:void(0)" novalidate>
+      <input name="email" type="email" placeholder="Tu correo que más lees aquí" autocomplete="email" required>
+      <input name="website" class="nf-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Quiero el curso</button>
+      <p class="nf-msg"></p>
+    </form>
+  </section>
+</main>
+
+<section id="listo" class="tarjeta">
+  <h2 class="subtitulo">¡Listo! Revisa tu correo</h2>
+  <p class="texto centrado">Te acabo de mandar la bienvenida y mañana te llega el primer día del curso. Si no ves el correo en unos minutos, búscalo en promociones o spam.</p>
+</section>
+
+<p class="pie">© Mario A. García Meza · <a href="https://marionomics.com">marionomics.com</a></p>
+</body>
+</html>
